@@ -1,6 +1,6 @@
 
 # Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement?
-End point 'Get all of the Current User's Bookings' is working, but I need to refactor, the code there a mess.
+End point 'Get all of the Current User's Bookings' is working, but I need to refactor, the code is a mess, need to do some clean-up.
 
 # Is there something you would like to have done but didn't have the time to do? How would you have approached that feature or task?
 I would like to add more edge cases to fulfill the real-word-situation.
