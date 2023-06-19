@@ -1,4 +1,4 @@
-Welcome to the API-project wiki!
+
 # Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement?
 End point 'Get all of the Current User's Bookings' is working, but I need to refactor, the code there a mess.
 
