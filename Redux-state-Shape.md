@@ -69,3 +69,7 @@ store = {
     },
   },
 };
+
+format
+!
+hi
