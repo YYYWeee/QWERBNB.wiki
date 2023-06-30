@@ -2,11 +2,11 @@
 store = {
   session: {
       user:{
-           email
-           firstName
-           id
-           lastName
-           userName
+        email
+        firstName
+        id
+        lastName
+        userName
       }
    },
   spots: {
