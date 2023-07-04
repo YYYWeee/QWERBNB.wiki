@@ -34,28 +34,25 @@ store = {
   reviews: {
     // When on a single spot, use the spot slice.
     spot: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        ReviewImages: [imagesData],
-      },
-      optionalOrderedList: [],
+        id,
+        review,
+        stars,
     },
     // When on the user's reviews, use the user slice.
-    user: {
-      [reviewId]: {
-        reviewData,
+    Reviews: {
+        id,
+        spotId,
+        userId,
+        review,
+        stars,
+        updatedAt,
+        createdAt,
         User: {
-          userData,
+          id,
+          firstName,
+          lastName,
         },
-        Spot: {
-          spotData,
-        },
-        ReviewImages: [imagesData],
-      },
-      optionalOrderedList: [],
+        ReviewImages: [id,url]
     },
   },
   bookings: {
