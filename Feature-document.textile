@@ -1,23 +1,12 @@
 Feature: Application Header
-
 Feature: Log in
-
-
 Feature: User Menu and Log Out
-
-
 Feature: Sign Up
-
 Feature: View Spot Details
-
 Feature: View Rating and Reviews
-
 Feature: Create a New Spot
-
 Feature: Post a Review
-
 Feature: Manage Spots
-
 Feature: Delete a Spot
 Feature: Update a Spot
 Feature: Delete a Review
