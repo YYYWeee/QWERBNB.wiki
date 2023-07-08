@@ -46,7 +46,7 @@ store = {
         id,
         url,
         preview,
-      }[],
+      },
     },
      
     },
