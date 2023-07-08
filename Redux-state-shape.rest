@@ -51,6 +51,9 @@ store = {
      
     },
   },
+
+reviews: {
+
   // review made by current user
   review: {
         id,
@@ -58,7 +61,7 @@ store = {
         stars,
     },
     //  Getting all Reviews based on Spot Id
-    Reviews: {
+    reviews: {
         id,
         spotId,
         userId,
@@ -74,7 +77,7 @@ store = {
         ReviewImages
     },
   },
-
+}
   //coming soon (not implemented yet)
   bookings: {
     user: {
