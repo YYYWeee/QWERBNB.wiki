@@ -76,7 +76,7 @@ reviews: {
         },
         ReviewImages
     },
-  },
+  
 }
   //coming soon (not implemented yet)
   bookings: {
