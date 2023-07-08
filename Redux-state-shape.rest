@@ -74,9 +74,11 @@ store = {
           firstName,
           lastName,
         },
-        ReviewImages: [id,url]
+        ReviewImages
     },
   },
+
+//coming soon (not implemented yet)
   bookings: {
     user: {
       [bookingId]: {
